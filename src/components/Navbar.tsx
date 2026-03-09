@@ -33,7 +33,7 @@ const Navbar = () => {
     >
       <div className="container mx-auto flex items-center justify-between py-4">
         <Link to="/" className="flex items-center gap-2">
-          <img src={kuduLogo} alt="Kudu Communications" className="h-10 md:h-12" />
+          <img src={kuduLogo} alt="Kudu Communications" className="h-10 md:h-12 brightness-0 invert drop-shadow-lg" />
         </Link>
 
         {/* Desktop nav */}
