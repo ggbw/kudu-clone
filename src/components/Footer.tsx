@@ -9,7 +9,7 @@ const Footer = () => {
         <div className="grid md:grid-cols-4 gap-10 mb-12">
           {/* Brand */}
           <div className="md:col-span-1">
-            <img src={kuduLogo} alt="Kudu Communications" className="h-10 mb-4" />
+            <img src={kuduLogo} alt="Kudu Communications" className="h-10 mb-4 bg-muted/80 rounded-lg p-1" />
             <p className="text-primary-foreground/50 text-sm leading-relaxed">
               Botswana's trusted telecommunications partner since 1986. Pursuit of Superior Performance.
             </p>

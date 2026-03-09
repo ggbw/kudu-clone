@@ -9,6 +9,7 @@ const navLinks = [
   { label: "About", path: "/about" },
   { label: "Services", path: "/services" },
   { label: "Industries", path: "/industries" },
+  { label: "Projects", path: "/projects" },
   { label: "Contact", path: "/contact" },
 ];
 
@@ -33,7 +34,7 @@ const Navbar = () => {
     >
       <div className="container mx-auto flex items-center justify-between py-4">
         <Link to="/" className="flex items-center gap-2">
-          <img src={kuduLogo} alt="Kudu Communications" className="h-10 md:h-12 brightness-0 invert drop-shadow-lg" />
+          <img src={kuduLogo} alt="Kudu Communications" className="h-10 md:h-12 bg-muted/80 rounded-lg p-1 backdrop-blur-sm" />
         </Link>
 
         {/* Desktop nav */}
